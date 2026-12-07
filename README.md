@@ -1,3 +1,5 @@
+# CFS has been added to official AFC support with v1.3 see https://github.com/AFCProject/AFC-Klipper-Add-On this repo is for my personal development so use the AFC site for the most up to date and stable as this will just be for my development/playground.
+
 # AFC Creality CFS
 
 [AFC](https://github.com/suchmememanyskill/AFC-Klipper-Add-On) unit
